@@ -2,6 +2,8 @@
 // Entry for make.fun bounty u-anik-hasan-the-houseplant-s-complaint-one-line-de7541cb
 //
 // One text message from a houseplant to its owner after a week without water.
+// Structure: the drought up front ("A week dry"), the visible damage, then
+// the twist — the owner watered the plastic fern instead, and it gloats.
 // The line is hardcoded: the same message on every run, no clock, no random,
 // no network, no reading files outside the repo. Node stdlib only.
 
@@ -9,9 +11,10 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 // The entry line: a deadpan complaint from the plant's own voice.
-// A week without water, and the owner watered the plastic fern instead.
+// A week without water, stated up front; the owner watered the plastic
+// fern instead, and the fern will not stop gloating about it.
 const LINE: string =
-  "You watered the plastic fern on Tuesday. My soil is cracked. It won't stop gloating.";
+  "A week dry. My soil's cracked. You watered the plastic fern Tuesday. It won't stop gloating.";
 
 // The entry must be exactly one line: fail loudly rather than emit a
 // malformed multi-line entry if the constant is ever edited by mistake.
