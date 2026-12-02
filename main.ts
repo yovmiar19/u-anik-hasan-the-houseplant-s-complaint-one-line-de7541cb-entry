@@ -14,7 +14,7 @@ import { join } from "node:path";
 // A week without water, stated up front; the owner watered the plastic
 // fern instead, and the fern will not stop gloating about it.
 const LINE: string =
-  "A week dry. My soil's cracked. You watered the plastic fern Tuesday. It won't stop gloating.";
+  "A week dry, soil cracked, leaves curling. Tuesday you watered the plastic fern. It has agreed to testify.";
 
 // The entry must be exactly one line: fail loudly rather than emit a
 // malformed multi-line entry if the constant is ever edited by mistake.
